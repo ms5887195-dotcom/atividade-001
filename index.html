@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio | Maria do socorro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+
+    <h1>Maria Do Socorro</h1>
+    <nav>
+    <ul>
+        <li><a href="#sobre">Sobre Mim</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <button id="theme-toggle">☀️</button>
+    </ul>
+</nav>
+</header>
+
+<main>
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+
+        <div class="sobre-conteudo">
+            <img src="perfil.png" alt="Foto de Naiara Cunha">
+
+            <p>
+                Bem-vindo ao meu portfólio! Sou Naiara Cunha, estou estudando tecnólogo em sistemas para internet estou começando na programação,tambem tenho uma grafica.
+            </p>
+        </div>
+    </section>
+    
+    <section id="projetos">
+        <h2>Meus Projetos</h2>
+        <p>Aqui estão alguns dos meus projetos:</p>
+        <div class="projetos-container"></div>
+    </section>
+    
+
+<section id="contato">
+    <h2>Contato</h2>
+
+<form id="meu-formulario">
+    <div class="campo">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" required>
+    </div>
+
+    <div class="campo">
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" required>
+    </div>
+
+    <div class="campo">
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" required></textarea>
+    </div>
+
+    <button type="submit">Enviar Mensagem</button>
+</form>
+</section>
+</main>
+<footer>
+    <p>&copy; 2026 desenvolvido por Maria do Socorro</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
